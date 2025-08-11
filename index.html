@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quelatos Inteligentes - Revolución en Nutrición Vegetal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        secondary: '#065F46',
+                        accent: '#34D399',
+                        dark: '#064E3B'
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite alternate',
+                        'slide-up': 'slide-up 0.8s ease-out'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+    <body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-effect">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center animate-pulse-glow">
+                        <i class="fas fa-seedling text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                        Quelatos Bio-wrapping -By Biota Organicos
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="hover:text-primary transition-colors">Inicio</a>
+                    <a href="#problema" class="hover:text-primary transition-colors">Problema</a>
+                    <a href="#solucion" class="hover:text-primary transition-colors">Solución</a>
+                    <a href="#tecnologia" class="hover:text-primary transition-colors">Tecnología</a>
+                    <a href="#proceso" class="hover:text-primary transition-colors">Proceso</a>
+                    <a href="#impacto" class="hover:text-primary transition-colors">Impacto</a>
+                    <a href="#contacto" class="hover:text-primary transition-colors">Contacto</a>
+                </div>
+                <button id="menu-toggle" class="md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center hero-pattern relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-gray-900/90 to-gray-800/90"></div>
+        <div class="container mx-auto px-4 z-10">
+            <div class="text-center">
+                <div class="animate-float mb-8">
+                    <div class="w-32 h-32 mx-auto bg-gradient-to-r from-primary to-accent rounded-full flex items-center justify-center animate-pulse-glow">
+                        <i class="fas fa-atom text-6xl text-white"></i>
+                    </div>
+                </div>
+                <h1 class="text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-slide-up">
+                    QUELATOS
+                </h1>
+                <h2 class="text-4xl md:text-6xl font-bold mb-8 animate-slide-up" style="animation-delay: 0.2s;">
+                    INTELIGENTES
+                </h2>
+                <p class="text-xl md:text-2xl mb-12 text-gray-300 max-w-4xl mx-auto animate-slide-up" style="animation-delay: 0.4s;">
+                    Revolución en nutrición vegetal con microorganismos de montaña, IoT e inteligencia artificial
+                </p>
+                <div class="flex flex-col md:flex-row gap-6 justify-center animate-slide-up" style="animation-delay: 0.6s;">
+                    <button class="bg-gradient-to-r from-primary to-accent px-12 py-4 rounded-full text-xl font-bold hover:scale-105 transition-transform shadow-2xl animate-pulse-glow">
+                        Descubre la Tecnología
+                    </button>
+                    <button class="border-2 border-primary px-12 py-4 rounded-full text-xl font-bold hover:bg-primary hover:scale-105 transition-all">
+                        Ver Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-3xl text-primary"></i>
+        </div>
+    </section>
+
+    <!-- Problema Section -->
+    <section id="problema" class="py-20 bg-gradient-to-br from-red-900/20 to-red-800/20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6 text-red-400">EL PROBLEMA</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    La agricultura moderna enfrenta desafíos críticos que limitan su potencial
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-red-900/30 p-8 rounded-2xl border border-red-500/30" data-aos="fade-right">
+                    <div class="text-6xl mb-6 text-red-400">
+                        <i class="fas fa-chart-line-down"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Absorción Ineficiente</h3>
+                    <p class="text-gray-300">
+                        Solo 30-50% de los nutrientes aplicados son realmente absorbidos por las plantas
+                    </p>
+                </div>
+                <div class="bg-red-900/30 p-8 rounded-2xl border border-red-500/30" data-aos="fade-up">
+                    <div class="text-6xl mb-6 text-red-400">
+                        <i class="fas fa-tint-slash"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Pérdida por Lixiviación</h3>
+                    <p class="text-gray-300">
+                        Millones de toneladas de fertilizantes se pierden contaminando suelos y aguas
+                    </p>
+                </div>
+                <div class="bg-red-900/30 p-8 rounded-2xl border border-red-500/30" data-aos="fade-left">
+                    <div class="text-6xl mb-6 text-red-400">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Baja Sostenibilidad</h3>
+                    <p class="text-gray-300">
+                        Los métodos tradicionales generan dependencia química y degradan el ecosistema
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solución Section -->
+    <section id="solucion" class="py-20 bg-gradient-to-br from-primary/20 to-accent/20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6 text-primary">LA SOLUCIÓN</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Quelatos revolucionarios que transforman la nutrición vegetal
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-link text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Quelación Avanzada</h3>
+                                <p class="text-gray-300">
+                                    Unimos micronutrientes esenciales (Fe, Zn, Mn) a moléculas orgánicas, protegiéndolos y haciéndolos 10x más biodisponibles
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-mountain text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Microorganismos de Montaña</h3>
+                                <p class="text-gray-300">
+                                    Aprovechamos la biodiversidad microbiana de ecosistemas montañosos para crear quelatos naturales y potentes
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-recycle text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">100% Sustentable</h3>
+                                <p class="text-gray-300">
+                                    Reducimos desperdicios en 70%, eliminamos contaminación y mejoramos la salud del suelo
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="relative">
+                        <div class="w-96 h-96 mx-auto bg-gradient-to-br from-primary to-accent rounded-full animate-pulse-glow flex items-center justify-center">
+                            <div class="w-80 h-80 bg-gray-900 rounded-full flex items-center justify-center">
+                                <i class="fas fa-seedling text-8xl text-primary animate-float"></i>
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-accent rounded-full animate-float flex items-center justify-center" style="animation-delay: -2s;">
+                            <i class="fas fa-atom text-2xl text-white"></i>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 w-20 h-20 bg-secondary rounded-full animate-float flex items-center justify-center" style="animation-delay: -4s;">
+                            <i class="fas fa-dna text-xl text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnología Section -->
+    <section id="tecnologia" class="py-20 tech-grid relative">
+        <div class="absolute inset-0 bg-gray-900/95"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+                    TECNOLOGÍA IoT + IA
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Integramos sensores inteligentes e inteligencia artificial para optimización en tiempo real
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="glass-effect p-8 rounded-2xl hover:scale-105 transition-transform" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-5xl mb-6 text-blue-400">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Sensores IoT</h3>
+                    <p class="text-gray-300 mb-4">
+                        Monitoreo continuo de pH, humedad, temperatura y niveles de nutrientes del suelo
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• Precisión ±0.1 pH</li>
+                        <li>• Transmisión inalámbrica</li>
+                        <li>• Batería 2 años</li>
+                        <li>• Resistente IP67</li>
+                    </ul>
+                </div>
+                <div class="glass-effect p-8 rounded-2xl hover:scale-105 transition-transform" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-5xl mb-6 text-purple-400">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Inteligencia Artificial</h3>
+                    <p class="text-gray-300 mb-4">
+                        Algoritmos predictivos que ajustan automáticamente las formulaciones de quelatos
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• Machine Learning</li>
+                        <li>• Predicción 7 días</li>
+                        <li>• Optimización continua</li>
+                        <li>• Análisis big data</li>
+                    </ul>
+                </div>
+                <div class="glass-effect p-8 rounded-2xl hover:scale-105 transition-transform" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-5xl mb-6 text-green-400">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">App Móvil</h3>
+                    <p class="text-gray-300 mb-4">
+                        Dashboard intuitivo para monitorear y controlar todo el sistema desde cualquier lugar
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• Alertas en tiempo real</li>
+                        <li>• Reportes automáticos</li>
+                        <li>• Control remoto</li>
+                        <li>• Historial detallado</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso Section -->
+    <section id="proceso" class="py-20 bg-gradient-to-br from-gray-800 to-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6">NUESTRO PROCESO</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    De la montaña al campo: proceso artesanal con ciencia de vanguardia
+                </p>
+            </div>
+            <div class="relative">
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-primary to-accent"></div>
+                <div class="space-y-16">
+                    <div class="flex items-center" data-aos="fade-right">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-3xl font-bold mb-4 text-primary">1. Recolección</h3>
+                            <p class="text-gray-300">
+                                Recolectamos microorganismos nativos de ecosistemas montañosos, seleccionando las cepas más eficientes para la quelación natural
+                            </p>
+                        </div>
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center relative z-10">
+                            <i class="fas fa-mountain text-white text-2xl"></i>
+                        </div>
+                        <div class="w-1/2 pl-8"></div>
+                    </div>
+                    <div class="flex items-center" data-aos="fade-left">
+                        <div class="w-1/2 pr-8"></div>
+                        <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center relative z-10">
+                            <i class="fas fa-flask text-white text-2xl"></i>
+                        </div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-3xl font-bold mb-4 text-accent">2. Fermentación</h3>
+                            <p class="text-gray-300">
+                                Cultivamos los microorganismos con sulfatos, cloruros y harinas de rocas minerales, creando un caldo rico en agentes quelantes naturales
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center" data-aos="fade-right">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-3xl font-bold mb-4 text-secondary">3. Quelación</h3>
+                            <p class="text-gray-300">
+                                Combinamos los micronutrientes con los agentes quelantes producidos, formando complejos estables y altamente biodisponibles
+                            </p>
+                        </div>
+                        <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center relative z-10">
+                            <i class="fas fa-link text-white text-2xl"></i>
+                        </div>
+                        <div class="w-1/2 pl-8"></div>
+                    </div>
+                    <div class="flex items-center" data-aos="fade-left">
+                        <div class="w-1/2 pr-8"></div>
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center relative z-10">
+                            <i class="fas fa-seedling text-white text-2xl"></i>
+                        </div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-3xl font-bold mb-4 text-primary">4. Aplicación Inteligente</h3>
+                            <p class="text-gray-300">
+                                Nuestro sistema IoT + IA determina la dosis óptima y momento preciso de aplicación para maximizar la absorción
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impacto Section -->
+    <section id="impacto" class="py-20 bg-gradient-to-br from-primary/10 to-accent/10">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6">IMPACTO TRANSFORMADOR</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Resultados comprobados que revolucionan la agricultura moderna
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-32 h-32 mx-auto bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mb-6 animate-pulse-glow">
+                        <span class="text-4xl font-bold">+40%</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-primary">Rendimiento</h3>
+                    <p class="text-gray-300">Incremento promedio en productividad de cultivos</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-32 h-32 mx-auto bg-gradient-to-br from-accent to-secondary rounded-full flex items-center justify-center mb-6 animate-pulse-glow">
+                        <span class="text-4xl font-bold">-70%</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-accent">Desperdicios</h3>
+                    <p class="text-gray-300">Reducción en pérdida de nutrientes</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-32 h-32 mx-auto bg-gradient-to-br from-secondary to-primary rounded-full flex items-center justify-center mb-6 animate-pulse-glow">
+                        <span class="text-4xl font-bold">95%</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-secondary">Absorción</h3>
+                    <p class="text-gray-300">Eficiencia en asimilación de nutrientes</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-32 h-32 mx-auto bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mb-6 animate-pulse-glow">
+                        <span class="text-4xl font-bold">100%</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-primary">Sostenible</h3>
+                    <p class="text-gray-300">Proceso completamente ecológico</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capacitación Section -->
+    <section class="py-20 bg-gradient-to-br from-purple-900/20 to-blue-900/20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6 text-purple-400">CAPACITACIÓN & SOPORTE</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Te enseñamos todo lo que necesitas saber para dominar la tecnología de quelatos
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="bg-purple-900/30 p-8 rounded-2xl border border-purple-500/30" data-aos="fade-right">
+                    <div class="text-5xl mb-6 text-purple-400">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Workshops Presenciales</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>• Fundamentos de quelación</li>
+                        <li>• Técnicas de fermentación</li>
+                        <li>• Uso de sensores IoT</li>
+                        <li>• Interpretación de datos</li>
+                        <li>• Casos de estudio reales</li>
+                    </ul>
+                </div>
+                <div class="bg-blue-900/30 p-8 rounded-2xl border border-blue-500/30" data-aos="fade-up">
+                    <div class="text-5xl mb-6 text-blue-400">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Plataforma Online</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>• Cursos interactivos 24/7</li>
+                        <li>• Videos demostrativos HD</li>
+                        <li>• Simuladores virtuales</li>
+                        <li>• Certificaciones oficiales</li>
+                        <li>• Comunidad de expertos</li>
+                    </ul>
+                </div>
+                <div class="bg-green-900/30 p-8 rounded-2xl border border-green-500/30" data-aos="fade-left">
+                    <div class="text-5xl mb-6 text-green-400">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Soporte Premium</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>• Consultoría personalizada</li>
+                        <li>• Soporte técnico 24/7</li>
+                        <li>• Visitas de campo</li>
+                        <li>• Análisis de resultados</li>
+                        <li>• Actualizaciones gratuitas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div data-aos="fade-up">
+                <h2 class="text-6xl font-bold mb-6">¿LISTO PARA LA REVOLUCIÓN?</h2>
+                <p class="text-2xl mb-12 text-gray-200">
+                    Únete a los agricultores que ya están transformando sus cultivos con nuestra tecnología
+                </p>
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <button class="bg-white text-gray-900 px-12 py-4 rounded-full text-xl font-bold hover:scale-105 transition-transform shadow-2xl">
+                        Solicitar Demo Gratuita
+                    </button>
+                    <button class="border-2 border-white px-12 py-4 rounded-full text-xl font-bold hover:bg-white hover:text-gray-900 transition-all">
+                        Hablar con Experto
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-6">CONTACTO</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Estamos aquí para impulsar tu éxito agrícola
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div data-aos="fade-right">
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Ubicación</h3>
+                                <p class="text-gray-300">Medellín, Antioquia, Colombia</p>
+                                <p class="text-gray-400">Centro de Innovación Agrícola</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Teléfono</h3>
+                                <p class="text-gray-300">+57 (4) 123-4567</p>
+                                <p class="text-gray-400">Línea WhatsApp: +57 300 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Email</h3>
+                                <p class="text-gray-300">info@quelatospro.com</p>
+                                <p class="text-gray-400">soporte@quelatospro.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Horario</h3>
+                                <p class="text-gray-300">Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+                                <p class="text-gray-400">Sábados: 9:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Nombre" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary focus:outline-none transition-colors">
+                            <input type="email" placeholder="Email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary focus:outline-none transition-colors">
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <input type="tel" placeholder="Teléfono" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary focus:outline-none transition-colors">
+                            <select class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary focus:outline-none transition-colors">
+                                <option>Tipo de Cultivo</option>
+                                <option>Hortalizas</option>
+                                <option>Frutales</option>
+                                <option>Cereales</option>
+                                <option>Ornamentales</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="¿Cómo podemos ayudarte?" rows="5" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary focus:outline-none transition-colors"></textarea>
+                        <button type="submit" class="w-full bg-gradient-to-r from-primary to-accent px-8 py-4 rounded-lg text-xl font-bold hover:scale-105 transition-transform shadow-xl">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-black">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
+                            <i class="fas fa-seedling text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                            Quelatos Pro
+                        </span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Revolucionando la agricultura con tecnología de quelatos inteligentes y sostenibles.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                            <i class="fab fa-facebook-f text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                            <i class="fab fa-twitter text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                            <i class="fab fa-instagram text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                            <i class="fab fa-linkedin-in text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Productos</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition-colors">Quelatos de Hierro</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Quelatos de Zinc</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Quelatos de Manganeso</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Mezclas Personalizadas</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Sistema IoT</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Servicios</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition-colors">Capacitación</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Consultoría</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Soporte Técnico</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Análisis de Suelos</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Monitoreo IoT</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">
+                        Recibe las últimas innovaciones y consejos agrícolas
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Tu email" class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-l-lg focus:border-primary focus:outline-none">
+                        <button class="bg-primary px-6 py-2 rounded-r-lg hover:bg-accent transition-colors">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 Quelatos Pro. Todos los derechos reservados. | 
+                    <a href="#" class="hover:text-primary transition-colors">Política de Privacidad</a> | 
+                    <a href="#" class="hover:text-primary transition-colors">Términos de Uso</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/573001234567" target="_blank" class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform animate-pulse-glow">
+            <i class="fab fa-whatsapp text-white text-3xl"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
